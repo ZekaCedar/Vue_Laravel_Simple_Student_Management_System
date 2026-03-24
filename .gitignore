@@ -1,0 +1,10 @@
+# Laravel
+laravel-be/vendor/
+# laravel-be/.env
+laravel-be/storage/logs/*
+laravel-be/bootstrap/cache/*
+
+# Vue
+vue-fe/node_modules/
+vue-fe/dist/
+# vue-fe/.env

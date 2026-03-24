@@ -1,0 +1,38 @@
+php artisan make:migration add_column_to_table_name
+
+# show full Urls
+php artisan route:list --path=api -v
+php artisan route:list
+php artisan route:list --path=api
+
+#with Sanctum, is Laravel's authentication package for APIs.
+php artisan install:api
+
+# Requirement to get avg of student marks and avg of subject marks
+php artisan make:controller ReportController
+php artisan make:class App/Services/ReportService
+
+# generate hint files composer require --dev barryvdh/laravel-ide-helper
+php artisan ide-helper:generate
+php artisan ide-helper:models --nowrite
+php artisan ide-helper:eloquent
+
+# trait is a reusable block of code that can be share across multiple classes without using inheritance.
+php artisan make:trait App/Traits/ApiResponses
+
+# reads all files in database/migrations/ and runs the up() method in each file to create tables in the database.
+php artisan migrate
+
+# Test Connection with DB before create
+php artisan db:show
+
+# Create Model + Migration + Controller + Resource
+php artisan make:model Student -mcr
+php artisan make:model Course -mcr
+php artisan make:model Exam -mcr
+-m — migration
+-c — controller
+-r — resource (adds index, create, store, show, edit, update, destroy methods)
+
+# create new laravel project
+composer create-project laravel/laravel project-name
